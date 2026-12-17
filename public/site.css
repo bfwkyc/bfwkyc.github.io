@@ -19,8 +19,10 @@ body {
 }
 a { color: var(--accent); overflow-wrap: anywhere; }
 .site-header {
+  position: sticky; top: 0; z-index: 10;
   display: flex; justify-content: space-between; align-items: center;
-  max-width: 960px; margin: 0 auto; padding: 18px 20px;
+  background: var(--bg);
+  padding: 18px max(20px, calc(50% - 460px));
   border-bottom: 1px solid var(--line);
 }
 .site-header .brand { font-weight: 700; color: var(--fg); text-decoration: none; }
