@@ -15,8 +15,9 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   line-height: 1.65;
   word-break: keep-all;
+  overflow-wrap: break-word;
 }
-a { color: var(--accent); }
+a { color: var(--accent); overflow-wrap: anywhere; }
 .site-header {
   display: flex; justify-content: space-between; align-items: center;
   max-width: 960px; margin: 0 auto; padding: 18px 20px;
