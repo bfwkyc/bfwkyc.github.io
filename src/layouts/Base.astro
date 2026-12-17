@@ -27,5 +27,14 @@ const { title, description } = Astro.props;
     <footer class="site-footer">
       <p>© 이창민. 수치는 각 프로젝트 문서에 적힌 측정 조건에서 나온 값입니다.</p>
     </footer>
+    <script is:inline>
+      // 모든 링크를 새 탭에서 연다. 같은 페이지 안의 #연락처 같은 링크는 그대로 둔다.
+      document.querySelectorAll('a[href]').forEach(function (a) {
+        var href = a.getAttribute('href');
+        if (!href || href.charAt(0) === '#') return;
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener noreferrer');
+      });
+    </script>
   </body>
 </html>
