@@ -1,4 +1,8 @@
+# FoundIt2 – 사진으로 유기동물 찾기(2025년 1월 ~ 2026년 11월)
+
 사진을 한 장 올리면, 공공 보호동물 공고 가운데 닮은 동물을 찾아 주는 웹앱입니다.
+
+- [저장소 열기](https://github.com/bfwkyc/foundit2_siglip_b16_384px_og)
 
 ---
 
@@ -12,11 +16,16 @@
 
 ## 프로젝트 개요
 
-- **인원**: 1명
-- **기간**: 2025년 1월 ~ 2026년 11월
 - **데이터**: 농림축산검역본부 국가동물보호정보시스템의 공공 API에서 받은 실제 공고입니다. 2026년 11월 15일 정기 수집 뒤 공공 공고는 전체 8,275건입니다. 개발 중에는 직접 올린 사진 51장으로 확인했습니다(2026년 11월 7일 기준).
-- **저장소**: 공개입니다. https://github.com/bfwkyc/foundit2_siglip_b16_384px_og
-- **사용한 기술**: Python과 Flask(백엔드), SigLIP 2(AI 모델, Apache-2.0, GPU, WSL), Supabase의 벡터 검색, React(화면), Windows 작업 스케줄러(정기 수집), Vercel(프론트엔드 배포), Cloudflare Quick Tunnel(백엔드 임시 공개)
+
+- **기술 스택**:
+  - Python과 Flask(백엔드)
+  - SigLIP 2(AI 모델, Apache-2.0, GPU, WSL)
+  - Supabase의 벡터 검색
+  - React(화면)
+  - Windows 작업 스케줄러(정기 수집)
+  - Vercel(프론트엔드 배포)
+  - Cloudflare Quick Tunnel(백엔드 임시 공개)
 
 **왜 Supabase를 골랐나:** 벡터와 동물 정보를 같은 데이터베이스에 두고, 검색 서버를 따로 둘 필요가 없어서입니다. 기획 단계에서 이미 정한 방식입니다. FAISS는 앱 안에서 직접 관리해야 하고, MongoDB Atlas는 이 규모에서는 이점이 작다고 판단했습니다.
 
