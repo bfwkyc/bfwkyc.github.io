@@ -3,6 +3,7 @@
 퀘이사존 하드웨어 게시판 글을 매일 수집해 Gemini로 요약하고 노션 페이지로 저장하는 자동화.
 
 - [노션 페이지 열기](https://app.notion.com/p/2026-12-14-4369eec994068147aca8d8db62aaab32?source=copy_link)
+- [저장소 열기](https://github.com/bfwkyc/quasarzone-daily-briefing)
 
 ### 기술 스택
 
