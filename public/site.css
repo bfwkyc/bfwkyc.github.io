@@ -1,0 +1,46 @@
+:root {
+  --fg: #1d1f23;
+  --muted: #5b6270;
+  --line: #e3e6ec;
+  --accent: #2f6fdb;
+  --bg: #ffffff;
+  --card: #f7f8fa;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--fg);
+  background: var(--bg);
+  font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+a { color: var(--accent); }
+.site-header {
+  display: flex; justify-content: space-between; align-items: center;
+  max-width: 960px; margin: 0 auto; padding: 18px 20px;
+  border-bottom: 1px solid var(--line);
+}
+.site-header .brand { font-weight: 700; color: var(--fg); text-decoration: none; }
+.site-header nav a { margin-left: 16px; color: var(--muted); text-decoration: none; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 56px; }
+h1 { font-size: 2rem; margin: 0 0 8px; }
+h2 { font-size: 1.4rem; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 24px 0 8px; }
+.lead { color: var(--muted); font-size: 1.05rem; margin: 0 0 24px; }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.card h3 { margin-top: 0; }
+.card .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 10px; }
+.card .proof { font-size: 0.95rem; margin: 10px 0 0; }
+.card .links { margin-top: 12px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.95rem; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 0.95rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; width: 120px; }
+video { width: 100%; border-radius: 10px; background: #000; }
+.site-footer { max-width: 960px; margin: 0 auto; padding: 20px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); }
+@media (max-width: 600px) {
+  h1 { font-size: 1.6rem; }
+  .site-header nav a { margin-left: 10px; }
+}

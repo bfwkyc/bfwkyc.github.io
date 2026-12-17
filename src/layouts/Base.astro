@@ -1,0 +1,33 @@
+---
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="stylesheet" href="/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="/" class="brand">이창민</a>
+      <nav>
+        <a href="/">홈</a>
+        <a href="/foundit/">FoundIt2</a>
+        <a href="#contact">연락처</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>© 이창민. 수치는 각 프로젝트 문서에 적힌 측정 조건에서 나온 값입니다.</p>
+    </footer>
+  </body>
+</html>

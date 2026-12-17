@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="이창민 · 포트폴리오" description="이창민의 개발 포트폴리오: 검색·AI 응답 품질 측정, 웹 서비스, 사내 AI 도구">
+  <h1>이창민</h1>
+  <p class="lead">
+    개발자로서 <strong>문제를 정확히 측정하고, 근거가 있는 기능을 만드는 것</strong>에 관심이 있습니다.
+    웹 서비스와 사내 AI 도구를 만들었습니다.
+  </p>
+  <table>
+    <tr><th>관심 분야</th><td>검색·AI 응답 품질 측정, 웹 성능, 서비스 운영</td></tr>
+    <tr><th>사용 도구</th><td>Python, TypeScript, Astro, React, Flask, FastAPI, Supabase(PostgreSQL + pgvector)</td></tr>
+  </table>
+
+  <h2>프로젝트</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Spin the Name</h3>
+      <p class="meta">돌림판 웹 도구 · 7개 언어 · Astro 정적 사이트</p>
+      <p>항목을 넣고 돌림판을 돌려 하나를 뽑는 웹 도구입니다.</p>
+      <p class="proof"><strong>성과:</strong> 검색 노출 개선을 위해 언어별 연결 태그와 사이트맵을 설계했습니다.</p>
+      <div class="links">
+        <a href="https://spinthename.net/ko/">사이트</a>
+        <a href="https://github.com/bfwkyc/spinthename-site">저장소</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>FoundIt2</h3>
+      <p class="meta">사진 검색 웹앱 · SigLIP 2 · Supabase 벡터 검색</p>
+      <p>사진 한 장으로 공공 보호동물 공고에서 닮은 동물을 찾는 웹앱입니다.</p>
+      <p class="proof"><strong>성과:</strong> 개 검색의 서버 처리 시간을 562ms로 줄였습니다(기준 1초 이하). 검색 실패를 줄이려 재시도와 결과 임시 저장을 도입했습니다.</p>
+      <div class="links">
+        <a href="/foundit/">상세 보기와 시연 영상</a>
+        <a href="https://github.com/bfwkyc/foundit2_siglip_b16_384px_og">저장소</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>VF-2 MOM</h3>
+      <p class="meta">절삭 라인 가상 운영 시스템 · 사내 문서 기반 AI 운영 비서 · 5인 팀</p>
+      <p>절삭 라인 가상 운영 시스템과 사내 문서 기반 AI 운영 비서를 만들었습니다.</p>
+      <p class="proof"><strong>성과:</strong> 안전 질문에서 "문서에 없다"는 잘못된 답 7개를 0개로 줄였습니다(실제 Claude 21문항 시험).</p>
+      <div class="links">
+        <a href="https://github.com/Ion-Mill/VF-2">저장소</a>
+      </div>
+    </article>
+  </div>
+
+  <h2 id="stack">기술 스택</h2>
+  <table>
+    <tr><th>Language</th><td>Python, TypeScript, JavaScript</td></tr>
+    <tr><th>Frontend</th><td>Astro, React</td></tr>
+    <tr><th>Backend</th><td>Flask, FastAPI</td></tr>
+    <tr><th>Data</th><td>Supabase(PostgreSQL + pgvector)</td></tr>
+    <tr><th>Infra</th><td>Cloudflare Workers, Cloudflare Quick Tunnel, Vercel, GitHub Pages</td></tr>
+  </table>
+
+  <h2 id="contact">연락처</h2>
+  <table>
+    <tr><th>이메일</th><td><a href="mailto:xaxxc@naver.com">xaxxc@naver.com</a></td></tr>
+    <tr><th>GitHub</th><td><a href="https://github.com/bfwkyc">github.com/bfwkyc</a></td></tr>
+  </table>
+</Base>

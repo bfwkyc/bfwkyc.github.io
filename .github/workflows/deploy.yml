@@ -1,0 +1,34 @@
+name: Deploy to GitHub Pages
+
+on:
+  # main 브랜치에 푸시할 때마다 배포한다.
+  push:
+    branches: [ main ]
+  # Actions 탭에서 수동 실행도 가능하다.
+  workflow_dispatch:
+
+# 저장소를 읽고, Pages에 배포하는 데 필요한 권한만 준다.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout your repository using git
+        uses: actions/checkout@v7
+      - name: Install, build, and upload your site
+        uses: withastro/action@v6
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
