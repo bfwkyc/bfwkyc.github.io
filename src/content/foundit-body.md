@@ -6,8 +6,6 @@
 
 <video src="/foundit2-demo.mp4" controls width="100%"></video>
 
-[영상 파일 보기 (MP4, 약 66초)](/foundit2-demo.mp4)
-
 푸들 사진 한 장을 올려 서울특별시 공고에서 닮은 동물을 찾는 과정입니다. 영상에서는 사진을 흐리게 처리했습니다.
 
 ---
