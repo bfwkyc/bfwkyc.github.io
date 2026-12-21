@@ -26,10 +26,10 @@ const { title, description } = Astro.props;
     <footer class="site-footer">
     </footer>
     <script is:inline>
-      // 링크를 새 탭에서 연다. 예외: 같은 페이지 안의 # 링크, 홈(/)으로 가는 링크, 메일 링크는 그대로 둔다.
+      // 바깥 링크는 새 탭에서 연다. 예외: 같은 페이지 안의 # 링크, 이 사이트 안의 링크(/로 시작: 홈, 상세 보기), 메일 링크는 그대로 둔다.
       document.querySelectorAll('a[href]').forEach(function (a) {
         var href = a.getAttribute('href');
-        if (!href || href.charAt(0) === '#' || href === '/' || href.indexOf('mailto:') === 0) return;
+        if (!href || href.charAt(0) === '#' || href.charAt(0) === '/' || href.indexOf('mailto:') === 0) return;
         a.setAttribute('target', '_blank');
         a.setAttribute('rel', 'noopener noreferrer');
       });
