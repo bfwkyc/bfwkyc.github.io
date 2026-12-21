@@ -38,10 +38,6 @@ h3 { font-size: 1.1rem; margin: 24px 0 8px; }
 .card .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 10px; }
 .card .proof { font-size: 0.95rem; margin: 10px 0 0; }
 .card .links { margin-top: 12px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.95rem; }
-.contact-popup { border: 1px solid var(--line); border-radius: 12px; padding: 24px; width: min(420px, calc(100% - 40px)); color: var(--fg); background: var(--bg); }
-.contact-popup::backdrop { background: rgba(0, 0, 0, 0.35); }
-.contact-popup h2 { margin: 0 0 12px; padding-top: 0; border-top: none; font-size: 1.2rem; }
-.contact-popup button { margin-top: 16px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); cursor: pointer; font: inherit; }
 table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 0.95rem; }
 th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { color: var(--muted); font-weight: 600; width: 120px; }

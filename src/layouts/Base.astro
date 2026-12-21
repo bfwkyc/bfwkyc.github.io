@@ -18,7 +18,6 @@ const { title, description } = Astro.props;
     <header class="site-header">
       <nav>
         <a href="/">홈</a>
-        <a href="#contact" id="contact-link">연락처</a>
       </nav>
     </header>
     <main>
@@ -26,33 +25,14 @@ const { title, description } = Astro.props;
     </main>
     <footer class="site-footer">
     </footer>
-    <dialog id="contact-popup" class="contact-popup" aria-labelledby="contact-popup-title">
-      <h2 id="contact-popup-title">연락처</h2>
-      <table>
-        <tr><th>Email</th><td><a href="mailto:xaxxc@naver.com">xaxxc@naver.com</a></td></tr>
-      </table>
-      <form method="dialog">
-        <button type="submit">닫기</button>
-      </form>
-    </dialog>
     <script is:inline>
-      // 링크를 새 탭에서 연다. 예외: 같은 페이지 안의 #연락처, 홈(/)으로 가는 링크, 메일 링크는 그대로 둔다.
+      // 링크를 새 탭에서 연다. 예외: 같은 페이지 안의 # 링크, 홈(/)으로 가는 링크, 메일 링크는 그대로 둔다.
       document.querySelectorAll('a[href]').forEach(function (a) {
         var href = a.getAttribute('href');
         if (!href || href.charAt(0) === '#' || href === '/' || href.indexOf('mailto:') === 0) return;
         a.setAttribute('target', '_blank');
         a.setAttribute('rel', 'noopener noreferrer');
       });
-
-      // 연락처: 홈에는 #contact 섹션이 있어 그대로 이동한다. 상세 페이지에는 없으므로 팝업을 띄운다.
-      var contactLink = document.getElementById('contact-link');
-      var contactPopup = document.getElementById('contact-popup');
-      if (contactLink && contactPopup && !document.getElementById('contact')) {
-        contactLink.addEventListener('click', function (e) {
-          e.preventDefault();
-          contactPopup.showModal();
-        });
-      }
     </script>
   </body>
 </html>
