@@ -44,10 +44,10 @@ const { title, description } = Astro.props;
         a.setAttribute('rel', 'noopener noreferrer');
       });
 
-      // 연락처: 모든 페이지에서 팝업으로 띄운다.
+      // 연락처: 홈에는 #contact 섹션이 있어 그대로 이동한다. 상세 페이지에는 없으므로 팝업을 띄운다.
       var contactLink = document.getElementById('contact-link');
       var contactPopup = document.getElementById('contact-popup');
-      if (contactLink && contactPopup) {
+      if (contactLink && contactPopup && !document.getElementById('contact')) {
         contactLink.addEventListener('click', function (e) {
           e.preventDefault();
           contactPopup.showModal();
