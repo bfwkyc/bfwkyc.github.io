@@ -2,7 +2,7 @@
 
 사진을 한 장 올리면, 공공 보호동물 공고 가운데 닮은 동물을 찾아 주는 웹앱입니다.
 
-- [저장소 열기](https://github.com/bfwkyc/foundit2_siglip_b16_384px_og)
+- [저장소 열기](https://github.com/bfwkyc/foundit2-portfolio)
 
 ---
 
