@@ -5,6 +5,18 @@
   --accent: #2f6fdb;
   --bg: #ffffff;
   --card: #f7f8fa;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e4eae7;
+    --muted: #93a19b;
+    --line: #26302c;
+    --accent: #4cc89a;
+    --bg: #0f1513;
+    --card: #141b19;
+    color-scheme: dark;
+  }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
