@@ -48,4 +48,4 @@ video { width: 100%; border-radius: 10px; background: #000; }
   .site-header nav a { margin-left: 10px; }
 }
 .tech { white-space: nowrap; }
-.tech-logo { width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px; }
+.tech-logo { box-sizing: content-box; width: 16px; height: 16px; padding: 2px; background: #fff; border-radius: 4px; vertical-align: -5px; margin-right: 6px; }
