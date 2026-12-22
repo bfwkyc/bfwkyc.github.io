@@ -3,7 +3,7 @@
 "Spin the Name"은 항목을 넣고 돌림판을 돌려 하나를 뽑는 단일 목적 웹 도구이며, 구글 애드센스(웹사이트에 광고를 붙여 수익을 얻는 구글 프로그램, 이하 애드센스) 승인을 받아 수익을 내려고 만든 광고 사이트다.
 
 - [돌림판 사이트 열기](https://spinthename.net/ko/)
-- [저장소 열기](https://github.com/bfwkyc/spinthename-portfolio)
+- [저장소 열기](https://github.com/bfwkyc/spinthename-public)
 
 ---
 
