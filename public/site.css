@@ -48,4 +48,5 @@ video { width: 100%; border-radius: 10px; background: #000; }
   .site-header nav a { margin-left: 10px; }
 }
 .tech { white-space: nowrap; }
-.tech-logo { box-sizing: content-box; width: 16px; height: 16px; padding: 2px; background: #fff; border-radius: 4px; vertical-align: -5px; margin-right: 6px; }
+/* 로고는 SVG를 마스크로 쓰고 글자색(currentColor)으로 칠한다. 어두운 화면에서도 글자와 같은 밝기로 보인다. */
+.tech-logo { display: inline-block; width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px; background-color: currentColor; -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
